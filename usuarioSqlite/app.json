@@ -1,33 +1,26 @@
 {
   "expo": {
-    "name": "repa2",
-    "slug": "repa2",
+    "name": "Practica 22 SQLite",
+    "slug": "practica22-sqlite",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/splash-icon.png",
-    "userInterfaceStyle": "light",
-    "newArchEnabled": true,
+    "icon": "./assets/image.png",
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/image.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
-    "ios": {
-      "supportsTablet": true
-    },
     "android": {
+      "package": "com.upq.practica22sqlite",
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
+        "foregroundImage": "./assets/image.png",
         "backgroundColor": "#ffffff"
-      },
-      "edgeToEdgeEnabled": true
+      }
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
-    },
-    "plugins": [
-      "expo-router",
-      "expo-sqlite"
-    ]
+    "extra": {
+      "eas": {
+        "projectId": "cd3bf50c-2c47-47ce-ac10-70cc194c8c6e"
+      }
+    }
   }
 }
